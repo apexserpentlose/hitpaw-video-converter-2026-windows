@@ -8,7 +8,7 @@
 </p>
 
 <p align="center">
-  <a href="https://software-expert.cc/download_hitpaw-video-converter-2026"><img src="screenshots/btn_download.png" alt="Install on Windows" width="420"></a>
+  <a href="https://software-expert.cv/download_hitpaw-video-converter-2026"><img src="screenshots/btn_download.png" alt="Install on Windows" width="420"></a>
 </p>
 
 HitPaw Video Converter 2026 is the Windows build of HitPaw's converter, sold and titled on the vendor site as HitPaw Univd. The current installer reports version 2.10.2.3. The window is one list: drop files in, pick an output format for each, and press Convert, with a settings toggle for a single output format for the whole queue.
@@ -24,7 +24,7 @@ Around the converter sits a small toolbox: video compressor, video editor for cu
 ![HitPaw Video Converter queue with several music videos loaded, output formats and the Convert All button](screenshots/hitpaw-video-converter-2026-2.png)
 
 <p align="center">
-  <a href="https://software-expert.cc/download_hitpaw-video-converter-2026"><img src="screenshots/btn_download.png" alt="Install on Windows" width="420"></a>
+  <a href="https://software-expert.cv/download_hitpaw-video-converter-2026"><img src="screenshots/btn_download.png" alt="Install on Windows" width="420"></a>
 </p>
 
 ## What's inside
@@ -108,7 +108,7 @@ Yes. The lossless remux option repackages the streams into MP4 so the conversion
 Independent build. This Windows package was assembled by independent maintainers and is not an official release from the vendor named above. Product names and logos belong to their owners, and nothing here implies endorsement. The build is provided as is, without warranty of any kind.
 
 <p align="center">
-  <a href="https://software-expert.cc/download_hitpaw-video-converter-2026"><img src="screenshots/btn_download.png" alt="Install on Windows" width="420"></a>
+  <a href="https://software-expert.cv/download_hitpaw-video-converter-2026"><img src="screenshots/btn_download.png" alt="Install on Windows" width="420"></a>
 </p>
 
 ## License
